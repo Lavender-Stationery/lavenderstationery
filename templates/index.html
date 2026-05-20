@@ -1,0 +1,52 @@
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <script src="https://cdn.jsdelivr.net/npm/htmx.org@2.0.10/dist/htmx.min.js"
+    integrity="sha384-H5SrcfygHmAuTDZphMHqBJLc3FhssKjG7w/CeCpFReSfwBWDTKpkzPP8c+cLsK+V"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Ephesis&family=Jost:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta property="og:title" content="Lavender Stationery" />
+  <meta property="og:description" content="Lavender Stationery" />
+  <meta property="og:url" content="https://lavenderstationery.com" />
+
+  <style>
+    .main-font {
+      font-family: "Jost", sans-serif;
+    }
+
+    .white-bg {
+      background-color: #edcffa;
+    }
+
+    .pink-text {
+      color: #a67fad
+    }
+  </style>
+</head>
+
+<body>
+  <div class="flex flex-col items-center justify-center white-bg pb-40 relative h-screen">
+    <div class="text-6xl md:text-4xl mt-12 font-light main-font text-center">Lavender Stationery</div>
+    <div class="text-2xl md:text-xl mt-4 font-light main-font text-center px-12">Bringing stationery joy to the Ann
+      Arbor community 🪻</div>
+    <div class="italic text-xl md:text-lg text-gray-700 mt-16 font-light main-font text-center">Coming soon! Sign up
+      below to get updates.</div>
+
+    <div id="signup" class="flex gap-x-4 mt-6 max-w-md w-full mx-auto text-center items-center justify-center main-font">
+      <label for="email-address" class="sr-only">Email address</label>
+      <input id="email-address" type="email" name="email" required placeholder="Enter your email" autocomplete="email"
+        class="min-w-0 flex-auto rounded-md bg-white px-3.5 py-2 text-base text-gray-900 outline-1 -outline-offset-1 outline-gray-300 placeholder:text-gray-400 focus:outline-2 focus:-outline-offset-2 focus:outline-indigo-600 sm:text-sm/6" />
+      <button type="submit" hx-post="/subscribe" hx-trigger="click" hx-include="#email-address" hx-target="#signup" hx-swap="innerHTML"
+        class="cursor-pointer flex-none rounded-md bg-indigo-600 px-3.5 py-2.5 text-sm font-semibold text-white shadow-xs hover:bg-indigo-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600">Subscribe</button>
+    </div>
+
+  </div>
+</body>
+
+</html>

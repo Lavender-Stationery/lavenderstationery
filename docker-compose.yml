@@ -1,0 +1,33 @@
+version: '3.8'
+
+services:
+  web:
+    build: .
+    ports:
+      - "5001:5001"
+    volumes:
+      - .:/app
+    environment:
+      - FLASK_APP=app.py
+      - FLASK_DEBUG=1
+      - DATABASE_URL=postgresql://lavender:lavender@database:5433/lavender_db
+      - PORT=5001
+    depends_on:
+      - database
+
+  database:
+    image: postgres:13
+    ports:
+      - "5433:5433"
+    volumes: 
+      - db:/var/lib/postgresql/data
+    environment:
+      - POSTGRES_USER=lavender
+      - POSTGRES_PASSWORD=lavender
+      - POSTGRES_DB=lavender_db
+      - PGPORT=5433
+
+
+volumes:
+  db:
+    driver: local
