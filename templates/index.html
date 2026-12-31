@@ -20,7 +20,7 @@
       font-family: "Jost", sans-serif;
     }
 
-    .white-bg {
+    body {
       background-blend-mode: lighten;
       background-color: rgba(255,255,255,0.25);
       background-image: url("/static/background.jpg");
@@ -33,13 +33,10 @@
 </head>
 
 <body>
-  <div class="flex flex-col items-center justify-center white-bg pb-40 relative h-screen">
+  <div class="flex flex-col items-center justify-center white-bg relative pt-24">
     <div class="text-6xl md:text-4xl mt-12 font-light main-font text-center">Lavender Stationery</div>
-    <div class="text-2xl md:text-xl mt-4 font-light main-font text-center px-12">Bringing stationery joy to the Ann
-      Arbor community 🪻</div>
-    <div class="italic text-xl md:text-lg text-gray-700 mt-16 font-light main-font text-center">Coming soon! Sign up
-      below to get updates.</div>
-
+    <div class="text-2xl md:text-xl mt-4 font-light main-font text-center px-12">Bringing stationery joy to the Ann Arbor community 🪻</div>
+    <div class="italic text-xl md:text-lg text-gray-700 mt-16 font-light main-font text-center">Coming in Fall 2027! Sign up below to get updates.</div>
     <div id="signup" class="flex gap-x-4 mt-6 max-w-md w-full mx-auto text-center items-center justify-center main-font px-3">
       <label for="email-address" class="sr-only">Email address</label>
       <input id="email-address" type="email" name="email" required placeholder="Enter your email" autocomplete="email"
@@ -47,7 +44,14 @@
       <button type="submit" hx-post="/subscribe" hx-trigger="click" hx-include="#email-address" hx-target="#signup" hx-swap="innerHTML"
         class="cursor-pointer flex-none rounded-md bg-indigo-600 px-3.5 py-2.5 text-sm font-semibold text-white shadow-xs hover:bg-indigo-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600">Subscribe</button>
     </div>
-
+    <div class="max-w-200 my-16 px-4 main-font">
+      <div class="font-semibold">What is Lavender Stationery?</div>
+      <p class="font-light mt-2">We are a stationery store coming soon to Ann Arbor, MI. Inspired by some of our favorite shops in NYC and Chicago, we'll have a variety of pens, notebooks, journaling supplies and more. We're working to stock your favorite brands and work by local artists. Lavender is also a place for community, and we plan on hosting regular events, like plan togethers and stationery swaps.<p>
+      <div class="font-semibold mt-4">Who is behind Lavender Stationery?</div>
+      <p class="font-light mt-2">We are a wife & husband team: Sarah and Gaurav. Sarah is a lifelong stationery fan, PhD candidate in Epidemiology, and trivia queen. Her Hobonichi Weeks Mega is her everyday carry, and she swears by her Uni Jetstream 4&1. Gaurav grew up in Ann Arbor, is a local puzzlemaker, and mayor of <a class="underline" href="https://puzzlelopolis.com/">Puzzlelopolis</a>. He's the math and spreadsheets part of this operation, and focuses on more of the behind-the-scenes.<p>
+      <div class="font-semibold mt-4">What is the latest update?</div>
+      <p class="font-light mt-2">We are kicking off a search for a store location in a few weeks. We'll start looking at spaces downtown to find the perfect home for our little shop. We're also starting to plan our initial inventory. If you have strong opinions about products we should carry, please email us at hello@lavenderstationery.com. We'd love to hear from you, and we'll definitely factor in community input.<p>
+    </div>
   </div>
 </body>
 
